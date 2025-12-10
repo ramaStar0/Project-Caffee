@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "991133030342",
+    "project_id": "cafe-c789a",
+    "storage_bucket": "cafe-c789a.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:991133030342:android:3cc0f5bb1f83a12d1f44c7",
+        "android_client_info": {
+          "package_name": "com.example.cafee"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCMP95VxOUa9D80tgIBHpCVpIxqR0nhYSY"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
